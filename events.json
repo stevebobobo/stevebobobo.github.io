@@ -1265,5 +1265,14 @@
     "target": "all",
     "source": "user",
     "completed": false
+  },
+  {
+    "id": "user-2026121601",
+    "date": "2026-12-16",
+    "title": "雲科大 AI 種子教師增能培訓 第一場（10:00~17:00，雲科大資訊中心二樓 AC209；可自備筆電；當天繳交 Claude Pro Invoice）",
+    "category": "研習",
+    "target": "teacher",
+    "source": "user",
+    "completed": false
   }
 ]
